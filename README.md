@@ -1,29 +1,24 @@
-# E-commerce Sales Analytics Dashboard 🛍️
+# CommerceLens | E-commerce Sales Analytics
 
-An interactive web application built with Streamlit to visualize key business performance indicators, trends, and sales behaviors from e-commerce transaction records.
+An interactive Streamlit workspace for exploring revenue, product demand and customer experience using the supplied cleaned order dataset.
 
-## 🚀 Live Demo
-Deploy this repository directly to [Streamlit Community Cloud](https://ecom-store.streamlit.app/).
+[Open the Streamlit app](https://ecom-store.streamlit.app/) · [Repository](https://github.com/malikshehryarali40/Ecommerec-Store-dataset)
 
-## 📊 Features & Visualizations
-- **Key Business Metrics (KPI Cards)**: View Total Revenue, Total Orders, Average Customer Rating, and Average Delivery Days dynamically.
-- **Interactive Filters**: Slice and dice data by product category and geographic region via the sidebar.
-- **Visualizations Included**:
-  1. *Distribution of Order Revenue* (Histplot with KDE)
-  2. *Number of Orders by Category* (Sorted Bar Chart)
-  3. *Unit Price vs. Revenue* (Scatter Plot with Category Hue)
+## Features
+- Revenue, orders, rating and delivery KPIs from the selected rows.
+- Product category, region and date filters with one-click reset.
+- Interactive monthly revenue trend, order revenue distribution, category orders, unit-price/revenue scatter and category/region comparisons.
+- Segment-level summary and CSV export without customer IDs.
+- Friendly missing-data and empty-filter handling. The app loads its own CSV by path; it does not require Colab, Localtunnel or an external IP lookup.
 
-## 🛠️ Local Installation & Running
-1. Clone this repository:
-   ```bash
-   git clone <your-github-repo-url>
-   cd <your-repo-folder>
-   ```
-2. Install required packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Start the dashboard:
-   ```bash
-   streamlit run app.py
-   ```
+The 5,000 supplied records are a course dataset, including dates later than today. They are not live sales, market predictions, or real-time business results. The original CSV was not modified.
+
+## Run locally
+Install Python 3.12, then run:
+
+```sh
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Deploy the repository root app.py with cleaned_orders.csv alongside it. The current update was tested on Streamlit 1.69.0 with actual CSV data, category/region filters, reset, desktop and mobile layouts.

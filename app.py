@@ -21,6 +21,12 @@ st.markdown("""
 [data-testid="stMetric"]{background:#fff;border:1px solid #dce5ed;border-radius:17px;padding:17px 18px;min-height:112px;box-shadow:0 3px 14px #18314c09;}
 [data-testid="stMetricLabel"],[data-testid="stMetricValue"]{color:#12253b!important}
 [data-testid="stMetricLabel"]{font-weight:620}
+[data-testid="stMetricValue"],[data-testid="stMetricValue"]>div{font-size:clamp(1.1rem,1.8vw,1.55rem)!important;white-space:normal!important;overflow-wrap:anywhere;text-overflow:clip!important;}
+[data-testid="stSidebar"] button p{color:#142b41!important}
+[data-testid="stSidebar"] [data-baseweb="tag"]{background:#137b80!important}
+[data-testid="stSidebar"] [data-baseweb="tag"] p{color:white!important}
+[data-baseweb="tab-highlight"]{background:#137b80!important}
+[data-baseweb="tab"][aria-selected="true"]{color:#137b80!important}
 .hero{border:1px solid #1d4b64;border-radius:23px;padding:27px 30px 29px;background:radial-gradient(ellipse at 88% 0%,#235f67 0%,#102d43 47%,#112339 90%);color:#f3f8ff;margin-bottom:20px;position:relative;overflow:hidden}
 .kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#7fe1bd;font-weight:750;display:flex;align-items:center;gap:8px}
 .dot{width:8px;height:8px;background:#4de1ad;border-radius:50%;display:inline-block;box-shadow:0 0 12px #4de1ad70}
